@@ -1,0 +1,21 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: GTM container is valid JSON
+        run: node -e "JSON.parse(require('fs').readFileSync('gtm/container-template.json','utf8')); console.log('GTM container OK')"
+      - name: WordPress script parses
+        run: node --check wordpress/form-tracking.js
+      - name: Type check tracking helper
+        run: npx -y -p typescript@5 tsc --noEmit --strict --target es2022 --lib es2022,dom --skipLibCheck src/tracking.ts
