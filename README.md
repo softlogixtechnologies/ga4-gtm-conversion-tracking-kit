@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/softlogixtechnologies/ga4-gtm-conversion-tracking-kit/actions/workflows/validate.yml"><img alt="Validate" src="https://github.com/softlogixtechnologies/ga4-gtm-conversion-tracking-kit/actions/workflows/validate.yml/badge.svg"/></a>
   <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-green.svg"/>
   <img alt="Google Tag Manager" src="https://img.shields.io/badge/Tag_Manager-246FDB?logo=googletagmanager&logoColor=white"/>
   <img alt="GA4" src="https://img.shields.io/badge/GA4-E37400?logo=googleanalytics&logoColor=white"/>
